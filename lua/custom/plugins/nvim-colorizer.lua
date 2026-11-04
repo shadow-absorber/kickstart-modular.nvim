@@ -1,17 +1,6 @@
-return {
-  'norcalli/nvim-colorizer.lua',
-  config = true,
-  lazy = true,
-  cmd = {
-    'ColorizerToggle',
-    'ColorizerAttachToBuffer',
-    'ColorizerReloadAllBuffers',
-    'ColorizerDetachFromBuffer',
-  },
-  opts = {
-    'css',
-    'javascriptreact',
-    'html',
-  },
-  ft = { 'css', 'javascriptreact', 'html' },
-}
+vim.pack.add({
+  "https://github.com/norcalli/nvim-colorizer.lua",
+})
+
+require("colorizer").setup()
+

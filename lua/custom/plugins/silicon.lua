@@ -1,38 +1,18 @@
-return {
-  'michaelrommel/nvim-silicon',
-  lazy = true,
-  cmd = 'Silicon',
-  init = function()
-    local wk = require 'which-key'
-    wk.add {
-      mode = { 'v' },
-      { '<leader>s', group = 'Silicon' },
-      {
-        '<leader>sc',
-        function()
-          require('nvim-silicon').clip()
-        end,
-        desc = 'Copy code screenshot to clipboard',
-      },
-      {
-        '<leader>sf',
-        function()
-          require('nvim-silicon').file()
-        end,
-        desc = 'Save code screenshot as file',
-      },
-      {
-        '<leader>ss',
-        function()
-          require('nvim-silicon').shoot()
-        end,
-        desc = 'Create code screenshot',
-      },
-    }
-  end,
-  main = 'nvim-silicon',
-  opts = {
-    font = 'Mononoki Nerd Font',
-    theme = 'Catppuccin Mocha',
-  },
-}
+--vim.pack.add { { src = "https://github.com/krivahtoo/silicon.nvim"} }
+-- require('silicon').setup {
+--   font = 'Mononoki Nerd Font=26',
+--   background = '#87f',
+--   theme = 'catppuccin',
+--   line_number = true,
+--   pad_vert = 80,
+--   pad_horiz = 50,
+--   output = {
+--     path = "/home/user/Pictures/Screenshots"
+--   },
+--   watermark = {
+--     text = ' @krivahtoo',
+--   },
+--   window_title = function()
+--     return vim.fn.fnamemodify(vim.fn.bufname(vim.fn.bufnr()), ':~:.')
+--   end,
+-- }

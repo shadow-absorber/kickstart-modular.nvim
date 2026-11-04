@@ -1,6 +1,7 @@
-return {
-  'nvim-tree/nvim-web-devicons',
-  require('nvim-web-devicons').setup {
+vim.pack.add({
+  { src = 'https://github.com/nvim-tree/nvim-web-devicons' }
+})
+require('nvim-web-devicons').setup {
     -- globally enable different highlight colors per icon (default to true)
     -- if set to false all icons will have the default icon's color
     color_icons = true,
@@ -12,5 +13,4 @@ return {
     -- prevents cases when file doesn't have any extension but still gets some icon
     -- because its name happened to match some extension (default to false)
     strict = true,
-  },
 }
